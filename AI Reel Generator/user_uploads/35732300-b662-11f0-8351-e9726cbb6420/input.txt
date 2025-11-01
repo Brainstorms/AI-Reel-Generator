@@ -1,0 +1,10 @@
+file '20230914.jpg'
+duration 1
+file '20230908.jpg'
+duration 1
+file '20230923.jpg'
+duration 1
+file '20231001.jpg'
+duration 1
+file '20231011.jpg'
+duration 1
